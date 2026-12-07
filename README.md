@@ -1,146 +1,142 @@
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                         ARYAN SINGH                            -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=220&section=header&text=Hey%20there!%20I'm%20Aryan%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Curious%20Mind%20%7C%20Building%20Things%20%7C%20Learning%20Every%20Day&descAlignY=58&descSize=16" width="100%"/>
+<!-- HERO -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=6,12,20&text=ARYAN%20SINGH&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Curiosity%20%E2%80%A2%20Code%20%E2%80%A2%20Creation&descAlignY=60&descSize=18" />
 
-<br/>
+<h3>👋 Hey, welcome to my little corner of GitHub!</h3>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+space!+%F0%9F%9A%80;Exploring+AI+%26+Data+Science+%F0%9F%A7%A0;Learning+to+build+better+software+%F0%9F%92%BB;One+commit%2C+one+lesson+at+a+time+%E2%9C%A8" alt="Typing SVG" />
+<p>
+  <em>Learning today. Building tomorrow. Improving every single day.</em>
+</p>
+
+<a href="https://github.com/thegeekyaryan">
+  <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github" />
 </a>
-
-<br/><br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-thegeekyaryan-181717?style=for-the-badge&logo=github)](https://github.com/thegeekyaryan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aryan-singh-a7b715413)
-![Profile Views](https://komarev.com/ghpvc/?username=thegeekyaryan&style=for-the-badge&color=4776E6&label=PROFILE+VISITORS)
+<a href="https://www.linkedin.com/in/aryan-singh-a7b715413">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="https://github.com/thegeekyaryan?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-Explore%20projects-8957E5?style=for-the-badge&logo=github" />
+</a>
 
 </div>
 
 ---
 
-## 🌌 A little about me
+## 🧑‍🚀 Who am I?
 
-Hey! I'm **Aryan Singh** — a student, developer in progress, and someone who genuinely enjoys figuring out how technology works.
+Hey! I'm **Aryan** — a student, curious problem-solver, and aspiring software engineer with a growing interest in the world of AI and technology.
 
-🎓 Pursuing **BS in Applied AI and Data Science at IIT Jodhpur**.
+🎓 **Education:** BS in Applied AI & Data Science — IIT Jodhpur
 
-🧠 Interested in Artificial Intelligence, Data Science, and Software Development.
+🧠 **Interests:** Artificial Intelligence, Data Science, Computer Science & Software Development
 
-💻 I enjoy experimenting with code, exploring new concepts, and turning ideas into projects.
+💻 **I enjoy:** Writing code, understanding how things work, experimenting with ideas, and building useful projects.
 
-🌱 Currently strengthening my programming fundamentals and exploring Data Structures & Algorithms.
+🌱 **Currently working on:** Strengthening programming fundamentals, exploring DSA, and improving my development skills.
 
-⚡ My philosophy: *Stay curious. Build things. Break things. Learn. Repeat.*
+🎯 **Long-term goal:** Become an exceptional engineer who can turn complex ideas into meaningful technology.
+
+> "The beautiful thing about learning is that nobody can take it away from you." — B.B. King
 
 ---
 
-## 🛠️ My Tech Playground
+## 🧰 My Developer Toolkit
 
-These are some of the technologies I've been learning and working with.
+A collection of tools and technologies I've been learning and exploring.
 
 <div align="center">
 
-### 💻 Programming Languages
+**👨‍💻 Languages**
 
-<img src="https://skillicons.dev/icons?i=python,cpp" />
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" alt="Programming languages" />
 
-### 📊 Data & Scientific Computing
+**📊 Data Science & Scientific Computing**
 
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=plotly&logoColor=blue" />
 
-### ⚙️ Tools I Use
+**⚙️ Development Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-
-</div>
-
----
-
-## 🚀 What I'm Exploring
-
-| 🔭 Area | 🌱 Current Journey |
-|:---|:---|
-| Programming | Improving Python & C++ |
-| Problem Solving | Starting Data Structures & Algorithms |
-| Data Science | Working with NumPy, Pandas & visualization |
-| Artificial Intelligence | Exploring the foundations of AI and ML |
-| Software Development | Learning to build useful applications |
-
----
-
-## 🧪 Things I'm Building
-
-I believe the best way to learn is to build something yourself.
-
-Take a look at my repositories — you'll find experiments, projects, practice, and ideas evolving over time.
-
-<div align="center">
-
-<a href="https://github.com/thegeekyaryan?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-4776E6?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development tools" />
 
 </div>
 
----
-
-## 📈 My GitHub Universe
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=thegeekyaryan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thegeekyaryan&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=thegeekyaryan&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=thegeekyaryan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" />
-
-</div>
+*These represent technologies I've studied, used, or explored — not a claim of professional mastery.*
 
 ---
 
-## 🐍 A little contribution activity
+## 🗺️ My Learning Journey
 
-<div align="center">
+I like keeping track of what I'm learning and where I want to go next.
 
-<img src="https://raw.githubusercontent.com/thegeekyaryan/thegeekyaryan/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" />
-
-</div>
+| Status | Topic | My focus |
+|:---:|---|---|
+| ✅ | Python | Programming fundamentals |
+| ✅ | C++ | Core syntax and concepts |
+| 🌱 | Data Structures & Algorithms | Problem-solving foundations |
+| 🌱 | NumPy & Pandas | Data manipulation |
+| 🌱 | Data Visualization | Understanding and communicating data |
+| 🔭 | Artificial Intelligence | Exploring AI and ML foundations |
+| 🔭 | Software Development | Building practical applications |
 
 ---
 
-## 💬 Let's Connect!
+## 🚀 Explore My Work
 
-I'm always happy to connect with people who love technology, learning, building projects, and sharing ideas.
+Code is more interesting when it becomes something people can actually use.
+
+I'm using my repositories to document experiments, practice, ideas, and projects as I grow.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/aryan-singh-a7b715413">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://github.com/thegeekyaryan">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20my%20journey-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/thegeekyaryan/thegeekyaryan.github.io">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thegeekyaryan&repo=thegeekyaryan.github.io&theme=tokyonight&hide_border=true" width="48%" />
 </a>
 
 <br/><br/>
 
-### ⭐ If you find something interesting here, feel free to explore!
+<a href="https://github.com/thegeekyaryan?tab=repositories">
+  <img src="https://img.shields.io/badge/🔎_Browse_All_Repositories-Explore%20my%20GitHub-4776E6?style=for-the-badge" />
+</a>
 
-**Thanks for stopping by! Have a wonderful day.** ☕
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,50:243B55,100:141E30&height=120&section=footer" width="100%"/>
+---
+
+## 🧠 Beyond the Code
+
+A few things that keep me curious:
+
+- 🔬 Understanding the science and logic behind technology.
+- 🧩 Solving problems and finding better approaches.
+- 🌍 Exploring how technology can solve real-world problems.
+- 📚 Learning something new, even if it's just one concept a day.
+- 🛠️ Turning ideas into experiments and experiments into projects.
+
+---
+
+## 📬 Find me around the internet
+
+<div align="center">
+
+<a href="https://github.com/thegeekyaryan">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/aryan-singh-a7b715413">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Have an interesting idea, project, or something worth discussing? Let's connect! 🤝**
+
+### Thanks for visiting! ⭐
+
+*Keep building. Keep questioning. Keep growing.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=6,12,20" />
 
 </div>
