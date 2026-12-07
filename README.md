@@ -1,142 +1,174 @@
 
 <div align="center">
 
-<!-- HERO -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=6,12,20&text=ARYAN%20SINGH&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Curiosity%20%E2%80%A2%20Code%20%E2%80%A2%20Creation&descAlignY=60&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:2D46B9,100:00D4FF&height=200&section=header&text=ARYAN%20SINGH&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Curious%20by%20nature.%20Developer%20by%20choice.&descSize=17&descAlignY=60" />
 
-<h3>👋 Hey, welcome to my little corner of GitHub!</h3>
+<br/>
 
-<p>
-  <em>Learning today. Building tomorrow. Improving every single day.</em>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Aryan+%F0%9F%91%8B;Exploring+the+world+of+AI+%26+Data+Science+%F0%9F%A7%A0;Learning.+Building.+Experimenting.+%F0%9F%9A%80;Always+curious%2C+always+improving+%E2%9C%A8" alt="Animated introduction" />
+
+<br/><br/>
 
 <a href="https://github.com/thegeekyaryan">
-  <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/aryan-singh-a7b715413">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://github.com/thegeekyaryan?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-Explore%20projects-8957E5?style=for-the-badge&logo=github" />
-</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=thegeekyaryan&style=flat-square&color=blueviolet&label=PROFILE+VISITORS" />
 
 </div>
 
 ---
 
-## 🧑‍🚀 Who am I?
+<h2 align="center">🌌 Welcome to my digital space</h2>
 
-Hey! I'm **Aryan** — a student, curious problem-solver, and aspiring software engineer with a growing interest in the world of AI and technology.
+Hey! I'm **Aryan Singh**, a student who loves technology, enjoys solving problems, and is always curious about what's possible with code.
 
-🎓 **Education:** BS in Applied AI & Data Science — IIT Jodhpur
+🎓 Studying **BS in Applied AI & Data Science at IIT Jodhpur**.
 
-🧠 **Interests:** Artificial Intelligence, Data Science, Computer Science & Software Development
+🧠 Interested in Artificial Intelligence, Data Science, Computer Science and Software Engineering.
 
-💻 **I enjoy:** Writing code, understanding how things work, experimenting with ideas, and building useful projects.
+💻 Learning by writing code, experimenting with ideas, and understanding things from the ground up.
 
-🌱 **Currently working on:** Strengthening programming fundamentals, exploring DSA, and improving my development skills.
-
-🎯 **Long-term goal:** Become an exceptional engineer who can turn complex ideas into meaningful technology.
-
-> "The beautiful thing about learning is that nobody can take it away from you." — B.B. King
+🚀 My goal is to become a really good engineer — not just someone who writes code, but someone who understands how things work.
 
 ---
 
-## 🧰 My Developer Toolkit
-
-A collection of tools and technologies I've been learning and exploring.
+<h2 align="center">⚡ My Tech Universe</h2>
 
 <div align="center">
 
-**👨‍💻 Languages**
+<h3>💻 Languages</h3>
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" alt="Programming languages" />
+<img src="https://skillicons.dev/icons?i=python,cpp" />
 
-**📊 Data Science & Scientific Computing**
+<h3>📊 Data Science & Visualization</h3>
 
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=plotly&logoColor=blue" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
 
-**⚙️ Development Tools**
+<h3>🛠️ Tools</h3>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development tools" />
-
-</div>
-
-*These represent technologies I've studied, used, or explored — not a claim of professional mastery.*
-
----
-
-## 🗺️ My Learning Journey
-
-I like keeping track of what I'm learning and where I want to go next.
-
-| Status | Topic | My focus |
-|:---:|---|---|
-| ✅ | Python | Programming fundamentals |
-| ✅ | C++ | Core syntax and concepts |
-| 🌱 | Data Structures & Algorithms | Problem-solving foundations |
-| 🌱 | NumPy & Pandas | Data manipulation |
-| 🌱 | Data Visualization | Understanding and communicating data |
-| 🔭 | Artificial Intelligence | Exploring AI and ML foundations |
-| 🔭 | Software Development | Building practical applications |
-
----
-
-## 🚀 Explore My Work
-
-Code is more interesting when it becomes something people can actually use.
-
-I'm using my repositories to document experiments, practice, ideas, and projects as I grow.
-
-<div align="center">
-
-<a href="https://github.com/thegeekyaryan/thegeekyaryan.github.io">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thegeekyaryan&repo=thegeekyaryan.github.io&theme=tokyonight&hide_border=true" width="48%" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/thegeekyaryan?tab=repositories">
-  <img src="https://img.shields.io/badge/🔎_Browse_All_Repositories-Explore%20my%20GitHub-4776E6?style=for-the-badge" />
-</a>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
 
 ---
 
-## 🧠 Beyond the Code
+<h2 align="center">🧭 The Learning Journey</h2>
 
-A few things that keep me curious:
+<div align="center">
 
-- 🔬 Understanding the science and logic behind technology.
-- 🧩 Solving problems and finding better approaches.
-- 🌍 Exploring how technology can solve real-world problems.
-- 📚 Learning something new, even if it's just one concept a day.
-- 🛠️ Turning ideas into experiments and experiments into projects.
+| 🌱 Learning | 🎯 Direction |
+|:---|:---|
+| Python & C++ | Strong programming fundamentals |
+| Data Structures & Algorithms | Better problem-solving |
+| NumPy & Pandas | Data analysis |
+| Data Visualization | Communicating insights |
+| Artificial Intelligence | Understanding intelligent systems |
+| Software Development | Building useful applications |
+
+</div>
 
 ---
 
-## 📬 Find me around the internet
+<h2 align="center">🧩 A little more about me</h2>
+
+<details>
+<summary><b>🧠 What keeps me curious?</b></summary>
+
+<br/>
+
+- How do search engines actually work?
+- How can machines learn from data?
+- How are large-scale software systems designed?
+- How can an idea become a useful product?
+- What makes an engineer truly great at problem-solving?
+
+I enjoy exploring questions like these and learning the concepts behind them.
+
+</details>
+
+<details>
+<summary><b>📚 What am I focusing on right now?</b></summary>
+
+<br/>
+
+- Improving Python and C++.
+- Building a stronger foundation in DSA.
+- Understanding data manipulation and visualization.
+- Exploring AI and machine learning fundamentals.
+- Becoming better at writing clean, logical code.
+
+</details>
+
+<details>
+<summary><b>🎯 Where do I see myself going?</b></summary>
+
+<br/>
+
+I want to explore the intersection of computer science, AI, research, and software engineering.
+
+I don't want to stop at learning syntax. I want to understand the mathematics, logic, architecture, and engineering behind the technology I use.
+
+</details>
+
+---
+
+<h2 align="center">💭 Developer's Corner</h2>
 
 <div align="center">
+
+### My current mindset
+
+**Learn → Experiment → Build → Fail → Understand → Improve**
+
+<br/>
+
+| 🧑‍💻 Developer rule | My interpretation |
+|---|---|
+| Don't just copy | Understand the logic |
+| Don't fear errors | Debug and learn |
+| Don't rush learning | Build strong foundations |
+| Stay curious | Ask better questions |
+| Keep building | Progress over perfection |
+
+<br/>
+
+**Today's progress matters more than yesterday's perfection.** ✨
+
+</div>
+
+---
+
+<h2 align="center">🤝 Let's Connect!</h2>
+
+<div align="center">
+
+I'm always open to connecting with curious minds, developers, students, and people who enjoy building interesting things.
+
+<br/>
 
 <a href="https://github.com/thegeekyaryan">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
 <a href="https://www.linkedin.com/in/aryan-singh-a7b715413">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**Have an interesting idea, project, or something worth discussing? Let's connect! 🤝**
+### ☕ Thanks for visiting!
 
-### Thanks for visiting! ⭐
+*Stay curious. Keep creating. Make things happen.*
 
-*Keep building. Keep questioning. Keep growing.*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=6,12,20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:2D46B9,100:090979&height=120&section=footer" />
 
 </div>
+
