@@ -76,3 +76,20 @@ Just making things. Just doing my best.
 
 ![English](https://img.shields.io/badge/English-2F81F7?style=flat-square)
 ![Hindi](https://img.shields.io/badge/Hindi-FF9933?style=flat-square)
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=thegeekyaryan&theme=dark&hide_border=true&background=0D1117" alt="GitHub streak" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=thegeekyaryan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thegeekyaryan&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thegeekyaryan&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+</p>
