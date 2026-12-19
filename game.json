@@ -1,0 +1,16 @@
+{
+ "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+ "moves": [],
+ "last_mover": null,
+ "over": false,
+ "result_text": "",
+ "last_uci": null,
+ "players": {},
+ "wins": {
+  "crowd": 0,
+  "bot": 0,
+  "draw": 0
+ },
+ "games": 1,
+ "total": 0
+}

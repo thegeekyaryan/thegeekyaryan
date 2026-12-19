@@ -1,49 +1,30 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=170&section=header&text=&animation=fadeIn" alt="" />
-
-<pre>
- █████╗ ██████╗ ██╗   ██╗ █████╗ ███╗   ██╗
-██╔══██╗██╔══██╗╚██╗ ██╔╝██╔══██╗████╗  ██║
-███████║██████╔╝ ╚████╔╝ ███████║██╔██╗ ██║
-██╔══██║██╔══██╗  ╚██╔╝  ██╔══██║██║╚██╗██║
-██║  ██║██║  ██║   ██║   ██║  ██║██║ ╚████║
-╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝
-</pre>
-
-<a href="https://github.com/thegeekyaryan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1400&color=58A6FF&center=true&vCenter=true&width=720&height=40&lines=Applied+AI+%26+Data+Science+%40+IIT+Jodhpur;Turning+messy+data+into+questions+worth+asking;Learning+in+public%2C+one+project+at+a+time" alt="Typing animation" />
-</a>
+<img src="assets/hero.svg" width="100%" alt="Aryan. Applied AI and Data Science at IIT Jodhpur." />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-singh-a7b715413/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/thegeekyaryan/)
+<a href="#research"><b>Research</b></a> &nbsp;·&nbsp; <a href="#chess"><b>Play chess with me</b></a> &nbsp;·&nbsp; <a href="#toolbox"><b>Toolbox</b></a> &nbsp;·&nbsp; <a href="#contact"><b>Contact</b></a>
 
-</div>
+<br/><br/>
 
-<br/>
-
-```text
-aryan@iit-jodhpur:~$ whoami
-Aryan Singh · Applied AI & Data Science student
-
-aryan@iit-jodhpur:~$ cat now.txt
-building   →  my first data projects, in public
-learning   →  statistics, machine learning, research methods
-next       →  blood-cell image classification
-open to    →  internships and research collaborations
-```
+<img src="assets/now.svg" width="760" alt="Terminal output: Aryan, applied AI and data science at IIT Jodhpur. Building first data projects in public, learning statistics and machine learning, next up blood-cell image classification, open to internships and research collaborations." />
 
 <br/>
 
-## ✦ Featured project
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<div align="center">
+<a id="research"></a>
+<h2>Research</h2>
+<sub>Questions first. Then data. Then an honest look at what held up.</sub>
 
-### [Gene Expression Analysis of ALL and AML Leukemia](https://github.com/thegeekyaryan/leukemia-gene-analysis)
+<br/><br/>
 
-*Which genes differ between two types of blood cancer, and do the differences hold in new patients?*
+<h3><a href="https://github.com/thegeekyaryan/leukemia-gene-analysis">Gene expression in ALL and AML leukemia</a></h3>
+
+<img src="assets/leukemia-figure.png" width="100%" alt="Left: volcano plot of 6,038 genes comparing AML and ALL, with 283 strong differences highlighted. Right: the 16 genes with the largest differences." />
+
+<br/>
 
 | 6,038 | 283 | 272 of 283 | 123 of 283 |
 |:---:|:---:|:---:|:---:|
@@ -51,52 +32,102 @@ open to    →  internships and research collaborations
 
 </div>
 
-I compared gene activity in acute lymphoblastic and acute myeloid leukemia using the Golub dataset, then tested my own findings on patients I had not used to find them. The direction of change held up. The size of the difference shrank, which was the most useful thing I learned.
+Acute lymphoblastic (ALL) and acute myeloid (AML) leukemia are two blood cancers that start in different cell families and are treated differently. I compared gene activity between them in 38 patients, then tested my own findings on 34 patients I had not used to find them.
 
-`Python` `pandas` `SciPy` `Welch's t-test` `Benjamini-Hochberg` `PCA` `seaborn`
-
-<br/>
-
-## ✦ Toolbox
+The direction of change held up. The size of the difference shrank. That gap is the most useful thing the project taught me.
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+`Python` &nbsp; `pandas` &nbsp; `SciPy` &nbsp; `Welch's t-test` &nbsp; `Benjamini-Hochberg` &nbsp; `PCA` &nbsp; `seaborn`
+
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="chess"></a>
+<h2>Play chess with me</h2>
+<sub>You are White. The bot is Black. Every link below opens a ready-made issue, you only press submit.</sub>
+
+<br/><br/>
 
 </div>
 
-<br/>
+<!-- CHESS:START -->
+<div align="center">
 
-## ✦ Credentials
+<img src="assets/board-0.svg" width="480" alt="Chess board. White to play." />
 
-- Google Advanced Data Analytics Professional Certificate
-- Google Analytics Certification (2026)
-- Academy Accreditation: Generative AI Fundamentals
+**Your move, White.** Pick any opening move below.<br/>
 
-<br/>
+<sub>Game #1 · 0 half-moves · crowd wins **0** · bot wins **0** · draws **0**</sub>
 
-## ✦ How I work
+</div>
 
-```text
-1. Ask a clear question.
-2. Look at the data before trusting it.
-3. Test the result on data it has not seen.
-4. Write down the limits, not only the wins.
-```
+<table>
+<tr>
+<td valign="top" width="52%">
 
-<br/>
+**Pick a move** (each link opens a ready-made issue, you only press submit)
+
+- ♙ **a2** → [a3](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Ca2a3&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.) · [a4](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Ca2a4&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.)
+- ♙ **b2** → [b3](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cb2b3&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.) · [b4](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cb2b4&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.)
+- ♙ **c2** → [c3](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cc2c3&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.) · [c4](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cc2c4&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.)
+- ♙ **d2** → [d3](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cd2d3&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.) · [d4](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cd2d4&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.)
+- ♙ **e2** → [e3](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Ce2e3&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.) · [e4](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Ce2e4&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.)
+- ♙ **f2** → [f3](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cf2f3&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.) · [f4](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cf2f4&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.)
+- ♙ **g2** → [g3](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cg2g3&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.) · [g4](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cg2g4&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.)
+- ♙ **h2** → [h3](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Ch2h3&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.) · [h4](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Ch2h4&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.)
+- ♘ **b1** → [a3](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cb1a3&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.) · [c3](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cb1c3&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.)
+- ♘ **g1** → [f3](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cg1f3&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.) · [h3](https://github.com/thegeekyaryan/thegeekyaryan/issues/new?title=chess%7Cmove%7Cg1h3&body=Just%20click%20%27Submit%20new%20issue%27.%20You%20do%20not%20need%20to%20change%20any%20text.%20Your%20move%20is%20played%20and%20the%20board%20updates%20in%20about%20a%20minute.)
+
+</td>
+<td valign="top" width="48%">
+
+**Recent moves**
+
+- No moves yet.
+
+**Top players**
+
+1. Be the first.
+
+</td>
+</tr>
+</table>
+<!-- CHESS:END -->
 
 <div align="center">
 
-*Small, finished projects over big, abandoned ones.*
+<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:0d1117&height=110&section=footer" alt="" />
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="toolbox"></a>
+<h2>Toolbox</h2>
+
+<img src="assets/skills.svg" width="860" alt="Python, SQL, pandas, NumPy, SciPy, scikit-learn, Matplotlib, seaborn, Jupyter, Git, statistics, data visualization." />
+
+<br/><br/>
+
+<h2>Credentials</h2>
+
+Google Advanced Data Analytics Professional Certificate<br/>
+Google Analytics Certification (2026)<br/>
+Academy Accreditation: Generative AI Fundamentals
+
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<a id="contact"></a>
+<h2>Contact</h2>
+
+<a href="https://www.linkedin.com/in/aryan-singh-a7b715413/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://leetcode.com/u/thegeekyaryan/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+
+<br/><br/>
+
+<sub>Chess pieces by Colin M. L. Burnett (GPL-2.0+), drawn with <a href="https://github.com/niklasf/python-chess">python-chess</a>. The bot is a small search engine written for this profile.</sub>
 
 </div>
